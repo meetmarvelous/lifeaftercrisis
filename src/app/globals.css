@@ -31,31 +31,11 @@ h1, h2, h3, h4 {
   font-family: var(--font-heading);
 }
 
-@keyframes partner-marquee {
-  0% {
-    transform: translateX(0);
-  }
-  100% {
-    transform: translateX(-50%);
-  }
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
 }
 
-.animate-partner-marquee {
-  display: flex;
-  width: max-content;
-  animation: partner-marquee 30s linear infinite;
-}
-
-.animate-partner-marquee:hover,
-.animate-partner-marquee:focus-within {
-  animation-play-state: paused;
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .animate-partner-marquee {
-    animation: none;
-    width: auto;
-    flex-wrap: wrap;
-    justify-content: center;
-  }
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
 }
