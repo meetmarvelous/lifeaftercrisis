@@ -36,9 +36,11 @@ export const SITE_INFO = {
   whatWeDoIntro:
     "Responding to people in State of Crisis within Our Communities, Single parents, Widows and Widowers Offering Bereavement Support. Assisting Those Are :",
   causesPageHeadline:
-    "Crisis of life are often inevitable but with the right support from us and positive mindset you will overcome",
-  causesPageSubheadline: "We have big heart to help those indeed face big challenges",
-  causesPageNote: "Walk the walk with them and see them recover to live normal lives again",
+    "Life’s crises are often unavoidable—but with the right support and a hopeful mindset, you can overcome.",
+  causesPageSubheadline:
+    "We have a big heart for people facing life’s biggest challenges.",
+  causesPageNote:
+    "We walk beside individuals and families every step of the way as they recover, rebuild, and live full lives again.",
   contactPageIntro:
     "If you’re in crisis and need to talk right now, there are many helplines staffed by trained people ready to listen. They won’t judge you, and could help you make sense of what you’re feeling.",
   donationHeadline: "Make a Donation Now!",
